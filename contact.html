@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên hệ | CFA Voyages</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/blog.css">
+  <script src="assets/blog.js" defer></script>
+</head>
+
+<body>
+  <div class="bg-glow" aria-hidden>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="./index.html" aria-label="CFA Voyages">
+          <div class="mark"></div>
+          <div>
+            <b>CFA Voyages</b>
+            <span>Blog du lịch • Gợi ý hành trình</span>
+          </div>
+        </a>
+
+        <div class="nav-links">
+          <a href="index.html#bai-moi">Bài mới</a>
+          <a href="index.html#newsletter">Deal</a>
+          <a href="contact.html">Liên hệ</a>
+        </div>
+
+        <div style="display:flex;gap:10px;align-items:center">
+          <a class="btn btn-ghost" href="./index.html">Về blog</a>
+          <a class="btn" href="#form">Gửi yêu cầu</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="hero fade-in">
+      <span class="pill"><span class="dot"></span> Liên hệ • Tư vấn lịch trình & báo giá</span>
+      <h1>Gửi brief. Nhận lịch trình rõ ràng.</h1>
+      <p>
+        Bạn cho mình thông tin tối thiểu: thời gian đi, số người, cung đường mong muốn và budget.
+        CFA Voyages sẽ tư vấn hành trình tối ưu + gợi ý vé/khách sạn phù hợp.
+      </p>
+
+      <div class="meta">
+        <span class="tag">⚡ Phản hồi nhanh</span>
+        <span class="tag">🧾 Budget minh bạch</span>
+        <span class="tag">🧳 Lịch trình tối ưu</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="grid two-col">
+
+      <!-- Left: Form -->
+      <section class="card fade-in" id="form" style="padding:16px">
+        <b style="font-size:14px">Form liên hệ</b>
+        <div class="helper">Điền càng rõ, lịch trình càng sát nhu cầu.</div>
+
+        <div style="margin-top:14px" class="row">
+          <input class="input" id="c_name" placeholder="Tên của bạn *" />
+          <input class="input" id="c_phone" placeholder="Số điện thoại (ưu tiên WhatsApp/Zalo)" />
+        </div>
+
+        <div style="margin-top:12px" class="row">
+          <input class="input" id="c_email" placeholder="Email" />
+          <select class="select" id="c_route">
+            <option value="">Bạn quan tâm tuyến nào?</option>
+            <option>Nam Âu (Ý – Monaco – Nice)</option>
+            <option>Tây Âu (Pháp – Bỉ – Hà Lan)</option>
+            <option>Thụy Sĩ / Alps</option>
+            <option>Bắc Âu (tránh nóng)</option>
+            <option>Khác (ghi trong nội dung)</option>
+          </select>
+        </div>
+
+        <div style="margin-top:12px" class="row">
+          <input class="input" id="c_dates" placeholder="Ngày đi (vd: 12/07 – 19/07)" />
+          <input class="input" id="c_budget" placeholder="Budget (vd: €1500/2 người)" />
+        </div>
+
+        <div style="margin-top:12px">
+          <textarea class="textarea" id="c_message" placeholder="Nội dung * (vd: muốn đi 7N6Đ, ưu tiên Rome–Florence–Nice, nhịp đi vừa, thích ăn ngon, không thích di chuyển nhiều...)"></textarea>
+          <div class="helper">* Bắt buộc: Tên + (SĐT hoặc Email) + Nội dung</div>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+          <button class="btn" onclick="submitContact()">Gửi yêu cầu</button>
+          <a class="btn btn-ghost" href="index.html#bai-moi">Xem bài để chọn lịch trình</a>
+        </div>
+
+        <div class="notice" id="c_out">Form này đang ở chế độ demo (chưa gửi ra ngoài). Khi cần lead thật, nối Google Form/API là xong.</div>
+      </section>
+
+      <!-- Right: Contact + info -->
+      <aside class="fade-in">
+        <div class="card side">
+          <h4>Thông tin liên hệ</h4>
+
+          <div class="kpi">
+            <b>WhatsApp / Zalo</b>
+            <span>[Điền số của bạn]</span>
+          </div>
+
+          <div class="kpi" style="margin-top:10px">
+            <b>Email</b>
+            <span>[Điền email của bạn]</span>
+          </div>
+
+          <div class="kpi" style="margin-top:10px">
+            <b>Giờ phản hồi</b>
+            <span>09:00–19:00 (Paris time)</span>
+          </div>
+
+          <div style="margin-top:14px">
+            <span class="badge">✅ Có lịch trình theo budget</span>
+            <div style="height:8px"></div>
+            <span class="badge">✅ Có gợi ý vé/khách sạn</span>
+            <div style="height:8px"></div>
+            <span class="badge">✅ Có tour ghép / private</span>
+          </div>
+
+          <h4 style="margin-top:16px">Đọc trước khi nhắn</h4>
+          <div class="side-list">
+            <a class="side-link" href="posts/nam-au-kinh-dien.html">
+              <b>Nam Âu kinh điển: 7–10 ngày</b>
+              <span>Lịch trình gợi ý + tips</span>
+            </a>
+            <a class="side-link" href="index.html#newsletter">
+              <b>Nhận deal</b>
+              <span>Gửi email để nhận deal tốt</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer id="lien-he">
+    <div class="container">
+      <div class="foot">
+        <div>© 2026 CFA Voyages • Liên hệ</div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Zalo</a>
+          <a href="#">Điều khoản</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

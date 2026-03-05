@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CFA Voyages Blog – Du lịch châu Âu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/blog.css">
+  <script src="assets/blog.js" defer></script>
+</head>
+
+<body>
+  <div class="bg-glow" aria-hidden>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="./index.html" aria-label="CFA Voyages Blog">
+          <div class="mark"></div>
+          <div>
+            <b>CFA Voyages</b>
+            <span>Blog du lịch • Gợi ý hành trình</span>
+          </div>
+        </a>
+
+        <div class="nav-links">
+          <a href="#bai-moi">Bài mới</a>
+          <a href="#chu-de">Chủ đề</a>
+          <a href="#newsletter">Deal</a>
+          <a href="contact.html">Liên hệ</a>
+        </div>
+
+        <div style="display:flex;gap:10px;align-items:center">
+          <a class="btn btn-ghost" href="#newsletter">Nhận deal</a>
+          <a class="btn" href="posts/nam-au-kinh-dien.html">Đọc bài nổi bật</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="hero fade-in">
+      <span class="pill"><span class="dot"></span> Blog du lịch dành cho người đi châu Âu lần đầu</span>
+      <h1>Đọc nhanh. Lên lịch chuẩn. Đi cho đáng.</h1>
+      <p>
+        Bài viết theo hướng “đọc xong là làm được”: lịch trình tối ưu, tips di chuyển, budget thực tế.
+        Xuất phát từ Paris hoặc đi nhiều nước theo cung đường hợp lý.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn" href="#bai-moi">Xem bài mới</a>
+        <a class="btn btn-ghost" href="#newsletter">Nhận deal</a>
+      </div>
+
+      <div class="meta" id="chu-de">
+        <span class="tag">🇫🇷 Xuất phát từ Paris</span>
+        <span class="tag">🧳 Lịch trình tối ưu</span>
+        <span class="tag">💶 Budget rõ ràng</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="grid layout">
+
+      <section class="fade-in" id="bai-moi">
+        <div class="card" style="padding:16px;margin-bottom:18px">
+          <b style="font-size:14px">Bài mới</b>
+          <div style="margin-top:6px;font-size:13px;color:var(--muted)">
+            Mỗi bài là một file HTML riêng trong thư mục <code>posts/</code>.
+          </div>
+        </div>
+
+        <div class="grid posts" id="postGrid">
+          <a class="card post-card" href="posts/nam-au-kinh-dien.html" data-title="Tour Nam Âu kinh điển 7–10 ngày">
+            <div class="post-cover" aria-hidden></div>
+            <div class="post-title">Tour Nam Âu kinh điển: 7–10 ngày đi sao cho đáng</div>
+            <div class="post-excerpt">Ý – Monaco – Nice • Lịch trình cho người muốn “đi nhiều nhưng không kiệt sức”.</div>
+            <div class="post-meta">
+              <span class="pill2">Nam Âu</span>
+              <span class="pill2">7–10 ngày</span>
+              <span class="pill2">Cập nhật 05/03/2026</span>
+            </div>
+          </a>
+
+          <!-- Placeholder card: bạn copy block này để thêm bài -->
+          <a class="card post-card" href="#" data-title="Bài tiếp theo (placeholder)">
+            <div class="post-cover" aria-hidden style="background:
+              linear-gradient(135deg, rgba(6,182,212,.20), rgba(99,102,241,.14)),
+              radial-gradient(circle at 30% 30%, rgba(255,255,255,.55), transparent 60%),
+              linear-gradient(135deg, #0b1220, #0b1220);"></div>
+            <div class="post-title">[Placeholder] Tiêu đề bài tiếp theo</div>
+            <div class="post-excerpt">Bạn tạo file trong posts/ rồi gắn link vào đây.</div>
+            <div class="post-meta">
+              <span class="pill2">Tag</span>
+              <span class="pill2">X ngày</span>
+              <span class="pill2">Template</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <aside class="fade-in">
+        <div class="card side">
+          <h4>Tìm bài viết</h4>
+          <div class="search" role="search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M11 18C14.866 18 18 14.866 18 11C18 7.13401 14.866 4 11 4C7.13401 4 4 7.13401 4 11C4 14.866 7.13401 18 11 18Z" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <input id="search" type="text" placeholder="Ví dụ: Rome, Nice, Switzerland..." oninput="filterPosts()" />
+          </div>
+
+          <div class="side-list">
+            <a class="side-link" href="posts/nam-au-kinh-dien.html">
+              <b>Nam Âu kinh điển (bài nổi bật)</b>
+              <span>Ý • Monaco • Nice</span>
+            </a>
+          </div>
+
+          <div class="newsletter" id="newsletter">
+            <h4>Nhận deal & bài mới</h4>
+            <p>Không spam. Chỉ gửi deal tốt và bài viết “đáng lưu”.</p>
+            <div class="nl-row">
+              <input id="email" type="email" placeholder="Email của bạn" />
+              <button class="btn" onclick="subscribe()">Đăng ký</button>
+            </div>
+            <div id="nlMsg" style="margin-top:8px;font-size:12px;color:var(--muted)"></div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer id="lien-he">
+    <div class="container">
+      <div class="foot">
+        <div>© 2026 CFA Voyages • Blog du lịch</div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Zalo</a>
+          <a href="#">Điều khoản</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
